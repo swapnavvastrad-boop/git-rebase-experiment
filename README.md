@@ -1,2 +1,2 @@
 Collaborator added this on the remote main branch
-git rebase experiment 
+git rebase experiment
